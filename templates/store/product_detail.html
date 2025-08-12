@@ -1,0 +1,264 @@
+{% extends 'base.html' %}
+{% load static %}
+
+
+{% block content %}
+
+<section class="product-section">
+        <div class="container-fluid-lg pb-5">
+            <div class="row">
+                <div class="col-xxl-9 col-xl-8 col-lg-7 wow fadeInUp" style="visibility: visible; animation-name: fadeInUp;">
+                    <div class="row g-4">
+                        <div class="col-xl-6 wow fadeInUp" style="visibility: visible; animation-name: fadeInUp;">
+                            <div class="product-left-box">
+                                <div class="row g-sm-4 g-2">
+                                    <div class="col-12">
+                                        <div class="product-main no-arrow slick-initialized slick-slider">
+                                            <div class="slick-list draggable"><div class="slick-track" style="opacity: 1; width: 100%;"><div class="slick-slide slick-current slick-active" data-slick-index="0" aria-hidden="false" tabindex="0" style="width: 100%; position: relative; left: 0px; top: 0px; z-index: 999; opacity: 1;">
+                                                <div class="slider-image">
+                                                    <img src="{{ single_product.images.url }}" class="img-fluid blur-up lazyloaded" alt="">
+                                                </div>
+                                            </div></div></div>
+                                        </div>
+                                    </div>
+                                </div>                                          
+                            </div>
+                        </div>
+
+                        <div class="col-xl-6 wow fadeInUp" style="visibility: visible; animation-name: fadeInUp;">
+                            <div class="right-box-contain pb-5">
+                                <h2 class="name"> {{ single_product.product_name}} </h2>
+                                <div class="product-contain">
+                                    <p class="w-100"> {{ single_product.description}} </p>
+                                </div>
+                                <div class="col-xxl-12 col-lg-12 col-sm-12">
+                                    <div class="product-sub-box">
+                                        <div class="col-xxl-4 img-box ratio_50">
+                                            <div href="product-digital.html" class="bg-size" style="background-image: url(&quot;{% static 'images/product/emperor_curry_cut.jpg' %}&quot;); background-size: cover; background-position: center center; background-repeat: no-repeat; display: block; height: 100%;">
+                                                <img src="{% static 'images/product/emperor_curry_cut.jpg' %}" class="bg-img" style="display: none;">
+                                            </div>
+                                        </div>
+                                        <div class="col-xxl-8 content-box">
+                                            <div class="top-content">
+                                                <a href="product-digital.html">
+                                                    <h5>Curry cut (May include head pieces)</h5>
+                                                </a>
+                                                <div class="d-flex align-items-center justify-content-between">
+                                                    <h6>Net Wt: <a href="shop-left-sidebar.html"> 480g </a>&nbsp; | &nbsp; Gross Wt: <a href="shop-left-sidebar.html"> 500g</a></h6>
+                                                </div>
+                                            </div>
+                                            <div class="price-rating pt-2">
+                                                <h3 class="theme-color price"><del class="text-content">₹435.00</del> ₹ {{ single_product.price}} <span class="offer theme-color">(8% off)</span></h3>
+                                                </div>
+                                                <div class="bottom-content">
+                                                    <div class="note-box product-package">
+                                                        {% if single_product.stock <= 0 %}
+                                                          <h5 class="stock-out">Out of Stock.</h5>
+                                                          {% else %}                                                        
+                                                        <div class="cart_qty qty-box product-qty">
+                                                            <div class="input-group">
+                                                                <button type="button" class="qty-left-minus" data-type="minus" data-field="">
+                                                                    <i class="fa fa-minus"></i>
+                                                                </button>
+                                                                <input class="form-control input-number qty-input" type="text" name="quantity" value="1">
+                                                                <button type="button" class="qty-right-plus" data-type="plus" data-field="">
+                                                                    <i class="fa fa-plus"></i>
+                                                                </button>
+                                                            </div>
+                                                        </div>
+                                                            <button onclick="location.href = 'cart.html';" class="btn btn-md cart-button text-white w-100">Add To Cart</button>
+                                                          {% endif %}
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                <div class="col-xxl-12 col-lg-12 col-sm-12">
+                                    <div class="product-sub-box">
+                                        <div class="col-xxl-4 img-box ratio_50">
+                                            <div href="product-digital.html" class="bg-size" style="background-image: url(&quot;{% static 'images/product/emperor-fillet_1.jpg' %}&quot;); background-size: cover; background-position: center center; background-repeat: no-repeat; display: block; height: 100%;">
+                                                <img src="{% static 'images/product/emperor-fillet_1.jpg' %}" class="bg-img" style="display: none;">
+                                            </div>
+                                        </div>
+                                        <div class="col-xxl-8 content-box">
+                                            <div class="top-content">
+                                                <a href="product-digital.html">
+                                                    <h5>Fillets</h5>
+                                                </a>
+                                                <div class="d-flex align-items-center justify-content-between">
+                                                    <h6>Net Wt: <a href="shop-left-sidebar.html"> 480g </a>&nbsp; | &nbsp; Gross Wt: <a href="shop-left-sidebar.html"> 500g</a></h6>
+                                                </div>
+                                            </div>
+                                            <div class="price-rating pt-2">
+                                                <h3 class="theme-color price"><del class="text-content">₹435.00</del> ₹ 309.00 <span class="offer theme-color">(8% off)</span></h3>
+                                                </div>
+                                                <div class="bottom-content">
+                                                    <div class="note-box product-package">
+                                                        <div class="cart_qty qty-box product-qty">
+                                                            <div class="input-group">
+                                                                <button type="button" class="qty-left-minus" data-type="minus" data-field="">
+                                                                    <i class="fa fa-minus"></i>
+                                                                </button>
+                                                                <input class="form-control input-number qty-input" type="text" name="quantity" value="1">
+                                                                <button type="button" class="qty-right-plus" data-type="plus" data-field="">
+                                                                    <i class="fa fa-plus"></i>
+                                                                </button>
+                                                            </div>
+                                                        </div>
+
+                                                        <button onclick="location.href = 'cart.html';" class="btn btn-md cart-button text-white w-100">Add To Cart</button>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                <div class="col-xxl-12 col-lg-12 col-sm-12">
+                                    <div class="product-sub-box">
+                                        <div class="col-xxl-4 img-box ratio_50">
+                                            <div href="product-digital.html" class="bg-size" style="background-image: url(&quot;{% static 'images/product/emperor-steaks_3.jpg' %}&quot;); background-size: cover; background-position: center center; background-repeat: no-repeat; display: block; height: 100%;">
+                                                <img src="{% static 'images/product/emperor-steaks_3.jpg' %}" class="bg-img" style="display: none;">
+                                            </div>
+                                        </div>
+                                        <div class="col-xxl-8 content-box">
+                                            <div class="top-content">
+                                                <a href="product-digital.html">
+                                                    <h5>Steaks</h5>
+                                                </a>
+                                                <div class="d-flex align-items-center justify-content-between">
+                                                    <h6>Net Wt: <a href="shop-left-sidebar.html"> 480g </a>&nbsp; | &nbsp; Gross Wt: <a href="shop-left-sidebar.html"> 500g</a></h6>
+                                                </div>
+                                            </div>
+                                            <div class="price-rating pt-2">
+                                                <h3 class="theme-color price"><del class="text-content">₹435.00</del> ₹ 309.00 <span class="offer theme-color">(8% off)</span></h3>
+                                                </div>
+                                                <div class="bottom-content">
+                                                    <div class="note-box product-package">
+                                                        {% if single_product.stock <= 0 %}
+                                                          <h5 class="stock-out">Out of Stock.</h5>
+                                                          {% else %}                                                        
+                                                        <div class="cart_qty qty-box product-qty">
+                                                            <div class="input-group">
+                                                                <button type="button" class="qty-left-minus" data-type="minus" data-field="">
+                                                                    <i class="fa fa-minus"></i>
+                                                                </button>
+                                                                <input class="form-control input-number qty-input" type="text" name="quantity" value="1">
+                                                                <button type="button" class="qty-right-plus" data-type="plus" data-field="">
+                                                                    <i class="fa fa-plus"></i>
+                                                                </button>
+                                                            </div>
+                                                        </div>
+                                                        <hr>
+                                                            <button onclick="location.href = 'cart.html';" class="btn btn-md cart-button text-white w-100">Add To Cart</button>
+                                                          {% endif %}
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>  
+                                <div class="payment-option">
+                                    <div class="product-title">
+                                        <h4>Guaranteed Safe Checkout</h4>
+                                    </div>
+                                    <ul>
+                                        <li>
+                                            <a href="javascript:void(0)">
+                                                <img src="{% static 'images/product/payment/1.svg' %}" class="blur-up lazyloaded" alt="">
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="javascript:void(0)">
+                                                <img src="{% static 'images/product/payment/2.svg' %}" class="blur-up lazyloaded" alt="">
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="javascript:void(0)">
+                                                <img src="{% static 'images/product/payment/3.svg' %}" class="blur-up lazyloaded" alt="">
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="javascript:void(0)">
+                                                <img src="{% static 'images/product/payment/4.svg' %}" class="blur-up lazyloaded" alt="">
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="javascript:void(0)">
+                                                <img src="{% static 'images/product/payment/5.svg' %}" class="blur-up lazyloaded" alt="">
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>                                                                                       
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xxl-3 col-xl-4 col-lg-5 d-none d-lg-block wow fadeInUp" style="visibility: visible; animation-name: fadeInUp;">
+                    <div class="right-sidebar-box">
+                        <div class="vendor-box">
+                            <div class="vendor-contain">
+                                <div class="vendor-image">
+                                    <img src="{% static 'images/product/vendor.png' %}" class="blur-up lazyloaded" alt="">
+                                </div>
+
+                                <div class="vendor-name">
+                                    <h5 class="fw-500">Noodles Co.</h5>
+
+                                    <div class="product-rating mt-1">
+                                        <ul class="rating">
+                                            <li>
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-star fill"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                            </li>
+                                            <li>
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-star fill"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                            </li>
+                                            <li>
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-star fill"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                            </li>
+                                            <li>
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-star fill"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                            </li>
+                                            <li>
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-star"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                            </li>
+                                        </ul>
+                                        <span>(36 Reviews)</span>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                            <p class="vendor-detail">Noodles &amp; Company is an American fast-casual
+                                restaurant that offers international and American noodle dishes and pasta.</p>
+
+                            <div class="vendor-list">
+                                <ul>
+                                    <li>
+                                        <div class="address-contact">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-map-pin"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                            <h5>Address: <span class="text-content">1288 Franklin Avenue</span></h5>
+                                        </div>
+                                    </li>
+
+                                    <li>
+                                        <div class="address-contact">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-headphones"><path d="M3 18v-6a9 9 0 0 1 18 0v6"></path><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path></svg>
+                                            <h5>Contact Seller: <span class="text-content">(+1)-123-456-789</span></h5>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="pt-25">
+                            <div class="hot-line-number">
+                                <h5>Hotline Order:</h5>
+                                <h6>Mon - Fri: 07:00 am - 08:30PM</h6>
+                                <h3>(+1) 123 456 789</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+{% endblock %}
